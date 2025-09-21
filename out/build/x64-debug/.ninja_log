@@ -1,0 +1,7 @@
+# ninja log v6
+3	836	7801865008237913	CMakeFiles/my_first_cmake_project.dir/my_first_cmake_project.cpp.obj	b02ec4f9001ee19d
+837	1049	7801865016611511	my_first_cmake_project.exe	9fcf7f7045a5ac39
+14	845	7801865352442400	CMakeFiles/my_first_cmake_project.dir/my_first_cmake_project.cpp.obj	b02ec4f9001ee19d
+846	948	7801865360850168	my_first_cmake_project.exe	9fcf7f7045a5ac39
+14	827	7801866276229985	CMakeFiles/my_first_cmake_project.dir/my_first_cmake_project.cpp.obj	b02ec4f9001ee19d
+827	956	7801866284414432	my_first_cmake_project.exe	9fcf7f7045a5ac39
